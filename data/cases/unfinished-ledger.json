@@ -1,0 +1,247 @@
+{
+  "id": "unfinished-ledger",
+  "title": "The Unfinished Ledger",
+  "hook": "Archivist Mara Venn was struck beside the harbor ledger. One page naming the bribe route is gone, and the bell rang early enough to scatter everyone who might have seen it happen.",
+  "questionLimit": 5,
+  "culpritId": "sera-dane",
+  "questions": [
+    {
+      "id": "midnight",
+      "label": "Where were they when the first bell rang?"
+    },
+    {
+      "id": "ledger",
+      "label": "Who handled the torn ledger page?"
+    },
+    {
+      "id": "mud",
+      "label": "Who came in with mud on their shoes?"
+    },
+    {
+      "id": "argument",
+      "label": "Who argued with Mara before the alarm?"
+    },
+    {
+      "id": "bell",
+      "label": "Who was near the bell rope?"
+    },
+    {
+      "id": "coat",
+      "label": "Who was wearing Bram's oilskin?"
+    }
+  ],
+  "suspects": [
+    {
+      "id": "sera-dane",
+      "name": "Sera Dane",
+      "role": "Council aide",
+      "summary": "Keeps the harbor tax books. Knew which ledger page named the payoff route."
+    },
+    {
+      "id": "tomas-reed",
+      "name": "Tomas Reed",
+      "role": "Night ferryman",
+      "summary": "Runs late crossings and owes half the harbor favors."
+    },
+    {
+      "id": "nila-hart",
+      "name": "Nila Hart",
+      "role": "Print apprentice",
+      "summary": "Delivered fresh ink before dusk and knows the archive corridors."
+    },
+    {
+      "id": "bram-sayle",
+      "name": "Bram Sayle",
+      "role": "Dock foreman",
+      "summary": "Owns the oilskin coat everyone borrows and never cleans his boots."
+    },
+    {
+      "id": "ida-morn",
+      "name": "Ida Morn",
+      "role": "Chapel caretaker",
+      "summary": "Maintains the bell tower and shuts the chapel after midnight."
+    }
+  ],
+  "witnesses": [
+    {
+      "id": "vesa-quin",
+      "name": "Vesa Quin",
+      "role": "Tea stall owner",
+      "bias": "Protects Tomas whenever she can; her brother works his ferry."
+    },
+    {
+      "id": "orrin-pell",
+      "name": "Orrin Pell",
+      "role": "Archive porter",
+      "bias": "Was asleep on duty and will trim the truth to hide that embarrassment."
+    },
+    {
+      "id": "sister-cal",
+      "name": "Sister Cal",
+      "role": "Chapel novice",
+      "bias": "Sees shapes and colors clearly from the bell stair, but not faces."
+    }
+  ],
+  "testimony": {
+    "vesa-quin": {
+      "midnight": {
+        "text": "Tomas was still at the east dock when the first bell rang. Sera had already swept past my stall with dry gloves and a temper.",
+        "claims": [
+          {
+            "subjectId": "sera-dane",
+            "fact": "archive-after-bell",
+            "label": "Was Sera still at the archive after the bell?",
+            "value": false
+          }
+        ]
+      },
+      "ledger": {
+        "text": "The only paper I saw after midnight was tucked in Tomas Reed's sleeve. He hid it the second he noticed me looking.",
+        "claims": [
+          {
+            "subjectId": "case",
+            "fact": "torn-page-holder",
+            "label": "Who held the torn ledger page?",
+            "value": "tomas-reed"
+          }
+        ]
+      },
+      "mud": {
+        "text": "Bram tracked half the harbor in on his boots. Loud, obvious mud. Nobody else needed a mop behind them.",
+        "claims": [
+          {
+            "subjectId": "case",
+            "fact": "muddy-visitor",
+            "label": "Who came in with mud on their shoes?",
+            "value": "bram-sayle"
+          }
+        ]
+      },
+      "argument": {
+        "text": "Bram was the one snapping at Mara before dusk about missing crates. Sera only hissed once he stomped away.",
+        "claims": [
+          {
+            "subjectId": "case",
+            "fact": "last-argument",
+            "label": "Who argued with Mara before the alarm?",
+            "value": "bram-sayle"
+          }
+        ]
+      }
+    },
+    "orrin-pell": {
+      "midnight": {
+        "text": "I woke to the archive door clicking after the first bell. Sera Dane came back alone and told me Mara had called for her.",
+        "claims": [
+          {
+            "subjectId": "sera-dane",
+            "fact": "archive-after-bell",
+            "label": "Was Sera still at the archive after the bell?",
+            "value": true
+          }
+        ]
+      },
+      "ledger": {
+        "text": "When I lifted the fallen lamp, I saw the torn ledger page folded into Sera's cuff. She snatched it before I could shout.",
+        "claims": [
+          {
+            "subjectId": "case",
+            "fact": "torn-page-holder",
+            "label": "Who held the torn ledger page?",
+            "value": "sera-dane"
+          }
+        ]
+      },
+      "argument": {
+        "text": "Mara and Sera were arguing over the missing bribe page. I remember because I was pretending not to hear them.",
+        "claims": [
+          {
+            "subjectId": "case",
+            "fact": "last-argument",
+            "label": "Who argued with Mara before the alarm?",
+            "value": "sera-dane"
+          }
+        ]
+      },
+      "bell": {
+        "text": "The bell rang early, and only someone who knew the council hallway could slip from the ledger room to the rope that fast.",
+        "claims": [
+          {
+            "subjectId": "case",
+            "fact": "bell-rope-user",
+            "label": "Who was near the bell rope?",
+            "value": "sera-dane"
+          }
+        ]
+      },
+      "coat": {
+        "text": "Sera borrowed Bram's oilskin before the rain started. Said the council couldn't see her in wet velvet.",
+        "claims": [
+          {
+            "subjectId": "case",
+            "fact": "borrowed-oilskin",
+            "label": "Who was wearing Bram's oilskin?",
+            "value": "sera-dane"
+          }
+        ]
+      }
+    },
+    "sister-cal": {
+      "midnight": {
+        "text": "I saw Ida lock the chapel side door before the bell. The only figure crossing the archive yard wore a narrow coat and moved like they were late.",
+        "claims": [
+          {
+            "subjectId": "ida-morn",
+            "fact": "at-bell-rope",
+            "label": "Was Ida at the bell rope?",
+            "value": false
+          }
+        ]
+      },
+      "ledger": {
+        "text": "I never saw the page itself, only someone flattening paper against a sleeve with careful fingers. Sera writes like that.",
+        "claims": [
+          {
+            "subjectId": "case",
+            "fact": "torn-page-holder",
+            "label": "Who held the torn ledger page?",
+            "value": "sera-dane"
+          }
+        ]
+      },
+      "mud": {
+        "text": "Whoever ran past the chapel step kept clear of the puddles. The boots I saw were clean, even with Bram's coat flapping around them.",
+        "claims": [
+          {
+            "subjectId": "case",
+            "fact": "muddy-visitor",
+            "label": "Who came in with mud on their shoes?",
+            "value": "none"
+          }
+        ]
+      },
+      "bell": {
+        "text": "The bell rope jerked early. The person there wore council-red cuffs, not chapel grey.",
+        "claims": [
+          {
+            "subjectId": "case",
+            "fact": "bell-rope-user",
+            "label": "Who was near the bell rope?",
+            "value": "sera-dane"
+          }
+        ]
+      },
+      "coat": {
+        "text": "The runner leaving the archive wore Bram's oilskin, but the hem flashed council-red beneath it.",
+        "claims": [
+          {
+            "subjectId": "case",
+            "fact": "borrowed-oilskin",
+            "label": "Who was wearing Bram's oilskin?",
+            "value": "sera-dane"
+          }
+        ]
+      }
+    }
+  }
+}
